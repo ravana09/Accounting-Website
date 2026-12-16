@@ -736,7 +736,6 @@
   .ls-folders>li{scroll-snap-align:start}
 
   /* about: photo never taller than the screen */
-  .ls-about-media img{max-height:max(360px,calc(100svh - 260px))}
   .ls-numbers{padding:0 0 24px}
   .ls-numbers .ls-stats{margin-top:0}
 }
@@ -756,83 +755,9 @@
 }
 
 /* short laptop screens (e.g. 1366×768, 1440×900): tighter spacing */
-@media (min-width:1081px) and (max-height:1000px){
-  .ls-contact-sec{padding-top:24px!important;padding-bottom:40px!important}
-  .ls-next{display:none}
-  .ls-direct{margin:22px 0 0}
-  .ls-opt{min-height:48px}
-  .ls-opts{gap:8px}
-  .ls-folder-sub{margin-top:14px}
-  .ls-sec,.ls-calc-sec,.ls-about-sec{padding-top:64px}
-  .ls-sec{padding-bottom:64px}
-  .ls-head{margin-bottom:28px}
-  .ls h2,.ls-head h2{font-size:clamp(32px,3.4vw,46px)}
-  .ls-hero{padding:28px 0 40px}
-  .ls-hero h1{font-size:clamp(40px,4.6vw,64px);margin:16px 0 14px}
-  .ls-picker{margin-top:20px}
-  .ls-hero-actions{margin-top:22px}
-  .ls-receipt-wrap{min-height:0;padding-bottom:1px}
-  .ls-receipt{padding:20px 22px 22px}
-  .ls-r-barcode{height:30px;margin:14px 10px 4px}
-  .ls-trust{margin-top:32px}
-  .ls-folder-body{padding:26px 26px 22px}
-  .ls-ticks{margin:8px 0 16px}
-  .ls-panel{padding:36px}
-  .ls-stamp-in{padding:22px 20px}
-  .ls-contact{padding:44px}
-  .ls-wizard{padding:26px}
-}
-@media (min-width:1081px) and (max-height:800px){
-  .ls-sec,.ls-calc-sec,.ls-about-sec{padding-top:44px}
-  .ls-sec{padding-bottom:44px}
-  .ls-head{margin-bottom:22px}
-  .ls-head-text{display:none}
-  .ls h2,.ls-head h2{font-size:clamp(30px,3vw,40px)}
-  .ls-hero{padding:18px 0 28px}
-  .ls-hero h1{margin:12px 0 10px}
-  .ls-trust{margin-top:22px;padding:8px}
-  .ls-trust li{padding:6px 10px}
-  .ls-trust-ico{width:36px;height:36px}
-  .ls-receipt-wrap{padding-top:28px}
-  /* services */
-  .ls-folder-body{padding:22px 22px 18px}
-  .ls-folder-ico{width:40px;height:40px;margin-bottom:12px;border-radius:12px}
-  .ls-folder h3{font-size:22px;margin-bottom:6px}
-  .ls-folder-sub{display:none}
-  .ls-ticks{gap:5px;margin:12px 0 12px}
-  .ls-folders{padding-top:36px}
-  /* who */
-  .ls-who .ls-head,.ls-who .ls-tabs{margin-bottom:18px}
-  .ls-panel{padding:26px 30px}
-  .ls-panel-answer{margin:10px 0 18px}
-  .ls-panel-rec li{padding:12px}
-  .ls-who .ls-industries{margin-top:16px}
-  /* about */
-  .ls-about{gap:48px}
-  .ls-body{font-size:16.5px;margin-top:12px}
-  .ls-values{margin-top:18px;gap:8px}
-  .ls-values li{padding:10px 14px}
-  .ls-about-media img{max-height:calc(100svh - 200px)}
-  /* contact */
-  .ls-contact{padding:32px 36px;gap:36px}
-  .ls-contact-copy>p{font-size:16px}
-  .ls-wizard{padding:22px}
-  .ls-wizard legend{font-size:22px}
-  .ls-hint{margin:2px 0 12px}
-  .ls-progress{margin-bottom:14px}
-  .ls-wizard-nav{padding-top:18px}
 
-  .ls-hero h1{font-size:clamp(36px,4vw,54px)}
-  .ls-lead{font-size:17px}
-  .ls-r-items{gap:6px}
-  .ls-r-barcode,.ls-r-thanks{display:none}
-  .ls-folder p:not(.ls-folder-sub){font-size:15px}
-}
-@media (min-width:1081px) and (max-height:920px){
-  .ls-folder-sub{display:none}
-  .ls-folder-ico{width:44px;height:44px;margin-bottom:14px}
-  .ls-ticks{margin:12px 0 14px}
-}
+
+
 
 /* ---------- tax calculator: spacious two-step layout ---------- */
 .tx-step{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-family:var(--f-head);font-weight:700;font-size:18px;color:var(--forest)}
@@ -907,50 +832,14 @@
 }
 
 /* laptop heights: keep the calculator on one screen without crowding */
-@media (min-width:1081px) and (max-height:1000px){
-  #tax.ls-calc-sec{padding-top:40px;padding-bottom:40px}
-  .tx{padding:40px 44px}
-  .ls-taxhelp{padding-top:48px}
-  .ls-taxhelp .tx-help{padding:36px}
-}
-@media (min-width:1081px) and (max-height:820px){
-  #tax.ls-calc-sec{padding-top:24px;padding-bottom:24px}
-  .tx{padding:30px 40px}
-  .tx-left{gap:20px}
-  .tx-head h2{font-size:clamp(28px,2.6vw,38px)}
-  .tx-head>p:last-child{display:none}
-  .tx-card{padding:24px}
-  .tx-result{padding:22px}
-  .tx-step{margin-bottom:12px}
-  .tx-note{display:none}
-  .tx-lcd .ls-lcd-num{font-size:clamp(32px,3vw,42px)}
-  .tx-bars{margin:14px 4px 6px;gap:10px}
-  .tx-tip{margin:12px 0;padding:10px 14px;font-size:14.5px}
-  .tx-toggle{margin-top:16px;min-height:58px}
-  .tx-age{margin-top:16px}
-  .ls-taxhelp .tx-help{padding:28px 32px}
-  .ls-taxhelp .tx-help-top{margin-bottom:20px}
-  .ls-taxhelp .tx-help li{padding:16px 18px}
-}
-@media (min-width:1081px) and (max-height:1000px){
-  .tx-grid{gap:30px}
-  .tx-lcd .ls-lcd-num{font-size:clamp(34px,3.2vw,46px)}
-  .tx-bars{margin:16px 4px 8px}
-}
-/* very short laptop browser windows: scale page content proportionally
-   (like browser zoom 88–94%) instead of squeezing spacing */
-@media (min-width:1081px) and (max-height:760px){ .ls main{zoom:.94} }
-@media (min-width:1081px) and (max-height:705px){ .ls main{zoom:.88} }
-@media (min-width:1081px) and (max-height:665px){ .ls main{zoom:.84} }
-@media (min-width:1081px) and (max-height:1000px){
-  .tx-card{padding:26px 28px}
-  .tx-left{gap:22px}
-  .tx-toggle{margin-top:18px;min-height:60px}
-  .tx-age{margin-top:18px}
-}
-@media (min-width:1081px) and (max-height:1000px){
-  #tax.ls-calc-sec{padding-top:28px;padding-bottom:28px}
-}
+
+
+
+
+
+
+
+
 .ls-about-media picture{display:block}
 /* top-bar phone link: full 44px tap target */
 .ls-util-in{min-height:44px}
@@ -965,7 +854,7 @@
   #services .ls-head .ls-head-text{grid-column:2;grid-row:2;margin:0 0 4px}
   #services .ls-rowctl{margin:0 0 -18px}
 }
-@media (min-width:1081px) and (max-height:820px){ .ls-hero{padding-bottom:14px} }
+
 #who .ls-kicker,#how .ls-kicker,#who .ls-swipe,#how .ls-swipe{color:var(--clay-dark)}
 
 /* =========================================================
@@ -1040,22 +929,55 @@
   .ls-folder-top h3{font-size:21px}
 }
 /* short laptop screens: keep both rows on one screen */
-@media (min-width:1081px) and (max-height:920px){
-  .ls-folder-body{padding:22px 24px 18px}
-  .ls-ticks{margin:10px 0 10px}
-  .ls-folders{gap:44px 20px}
-}
-@media (min-width:1081px) and (max-height:820px){
-  .ls-ticks{display:none}
-  .ls-folder p:not(.ls-folder-sub){margin-bottom:8px}
-}
-@media (min-width:1081px) and (max-height:1000px){
-  #services.ls-sec{padding-top:36px;padding-bottom:36px}
-  .ls-ticks{gap:4px 16px;margin:10px 0 10px}
-  .ls-ticks li{font-size:14px;line-height:1.4}
-  .ls-folder-body{padding:20px 24px 16px}
-  .ls-folders{gap:40px 20px}
-}
-@media (min-width:1081px) and (max-height:820px){
-  #services.ls-sec{padding-top:26px;padding-bottom:22px}
+
+
+
+
+
+/* =========================================================
+   Breathing room v3 (client feedback: "more space for each section")
+   One consistent vertical rhythm that scales with screen height.
+   Placed last so it overrides the earlier laptop-fit squeezing.
+   ========================================================= */
+.ls main{--sec-pad:clamp(72px,11vh,128px)}
+@media (max-width:760px){.ls main{--sec-pad:64px}}
+
+.ls main>section+section{margin-top:0}
+#services.ls-sec,#who.ls-sec,#tax-help.ls-sec,#how.ls-sec,#about.ls-sec,#reviews.ls-sec,#faq.ls-sec{
+  padding-top:var(--sec-pad)!important;padding-bottom:var(--sec-pad)!important}
+/* boxed tools: air around the box instead of inside the section */
+#tax.ls-calc-sec{padding:0!important;margin-top:calc(var(--sec-pad) * .55);margin-bottom:calc(var(--sec-pad) * .15)}
+#contact.ls-sec{padding:0!important;margin-top:calc(var(--sec-pad) * .7);margin-bottom:var(--sec-pad)}
+.ls-numbers{padding:0 0 calc(var(--sec-pad) * .2)!important}
+#about.ls-sec{padding-bottom:calc(var(--sec-pad) * .6)!important}
+
+/* more room between headings and content */
+.ls-head{margin-bottom:clamp(32px,5.5vh,60px)!important}
+#services .ls-head{margin-bottom:clamp(16px,3vh,32px)!important}
+.ls-who .ls-head,.ls-who .ls-tabs{margin-bottom:clamp(24px,4vh,40px)!important}
+.ls-taxhelp .tx-help-top{margin-bottom:clamp(28px,4.5vh,48px)!important}
+.ls-faq{gap:clamp(40px,6vw,88px)}
+.ls-about{gap:clamp(40px,6vw,88px)}
+
+/* jump links: section top lands just under the header; its padding gives the air */
+.ls section[id]{scroll-margin-top:84px}
+#tax,#contact{scroll-margin-top:120px}
+@media (max-width:1080px){.ls section[id]{scroll-margin-top:76px}}
+@media (max-width:760px){.ls section[id]{scroll-margin-top:68px} #tax,#contact{scroll-margin-top:92px}}
+
+/* =========================================================
+   Restore full service cards (client preferred the original look)
+   ========================================================= */
+.ls-folder-top{display:block;margin:0}
+.ls-folder-top .ls-folder-ico{margin-bottom:22px}
+.ls-folder-top h3{font-size:26px;margin-bottom:10px}
+.ls-folder-body{padding:32px 30px 30px}
+.ls-folder-sub{display:block}
+.ls-folder p:not(.ls-folder-sub){font-size:16px}
+.ls-ticks{display:grid;gap:8px;margin:10px 0 24px}
+.ls-ticks li{font-size:15.5px}
+.ls-folders{gap:56px 22px;padding-top:30px}
+@media (max-width:760px){
+  .ls-folder-body{padding:26px 22px 22px}
+  .ls-folder-top h3{font-size:22px}
 }

@@ -45,13 +45,11 @@ Gold triangle mark + "LEMORIA" (Cormorant Garamond) + "BEYOND NUMBERS" (Montserr
 ## Placeholders to replace
 Contact details, stats, testimonial names and the three extra services in `src/content.js`.
 
-## Laptop fit rule
-On laptops (width ≥ 1081px) every section must fit in one screen below the sticky header.
-Tested browser viewports: 1920×952, 1718×690, 1536×730, 1440×900, 1440×789, 1366×768, 1366×657.
-- Height tiers in `site.css`: ≤1000px, ≤920px, ≤820px/800px tighten spacing only moderately.
-- Below 760px tall, `main` scales proportionally with `zoom` (0.94 / 0.88 / 0.84) instead of squeezing spacing.
-- Phones and tablets scroll naturally; content must still never overflow its section (no sideways scroll).
-- QA scripts (axe-core, responsive, functional, fit) live outside the repo in the session scratchpad.
+## Spacing rule (client decision, replaces the earlier "one section per screen" rule)
+Sections may be taller than the screen. Never hide content or shrink type to make a section fit.
+- Vertical rhythm: `--sec-pad: clamp(72px, 11vh, 128px)` top and bottom on every open section (64px on phones).
+- Heading → content gap: `clamp(32px, 5.5vh, 60px)`.
+- Services: static grid, 3 per row (2 on tablets, 1 on phones), never a scrolling row.
 
 ## Section framing rule (client feedback)
 Do not box every section. Boxes are only for interactive tools:

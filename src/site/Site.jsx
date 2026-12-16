@@ -227,7 +227,7 @@ function Services({ onPick }) {
                   {s.points.map((p) => <li key={p}><Icon name="check" size={16} stroke={2.4} />{p}</li>)}
                 </ul>
                 <a href="#contact" className="ls-folder-link" onClick={() => onPick(s.title)}>
-                  Ask about {shortName(s.title).toLowerCase()} <Icon name="arrow" size={16} />
+                  Ask about {shortName(s.title).replace(/\b([A-Z])([a-z])/g, (m, a, b) => a.toLowerCase() + b)} <Icon name="arrow" size={16} />
                 </a>
               </div>
             </li>
